@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this certificate or independent zero-float verifiers, please cite it as below."
+title: "Certified Upper Bound for the Planar Euclidean Minimum Spanning Tree Constant (C_109a)"
+type: software
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd"
+license: MIT
+date-released: "2026-12-27"
+repository-code: "https://github.com/c1theo/c109a-euclidean-mst-certificate"
+keywords:
+  - euclidean-minimum-spanning-tree
+  - stochastic-geometry
+  - poisson-point-process
+  - computer-assisted-proof
+  - zero-float
+  - exact-arithmetic
+  - optimization-problems
+  - pure-mathematics

@@ -1,0 +1,10 @@
+*.exe
+*.o
+*.out
+verify_c109a_v1
+verify_c109a_v2
+__pycache__/
+*.pyc
+v1_w_nodes.csv
+v2_w_nodes.csv
+optimizationproblems/
